@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CyberSafe | Cybersecurity Awareness</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <a href="#home" class="logo">CyberSafe</a>
+
+        <button id="themeToggle">🌙</button>
+
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#threats">Threats</a></li>
+            <li><a href="#tips">Safety Tips</a></li>
+            <li><a href="#faq">FAQ</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+
+    <div class="hero-content">
+        <h1>Stay Safe in the Digital World</h1>
+        <p>Learn cybersecurity and protect yourself from online threats.</p>
+        <button>Learn More</button>
+    </div>
+
+    <div class="hero-image">
+        <img src="images/security.png" alt="Cybersecurity Security">
+    </div>
+
+    </section>
+
+    <!-- Threats Section -->
+    <section class="threats" id="threats">
+
+        <h2>Common Cyber Threats</h2>
+
+        <div class="card-container">
+
+            <div class="card">
+                 <img src="images/network.png" alt="Network Security">
+                <h3>🎣 Phishing</h3>
+                <p>Fake emails or websites designed to steal your passwords and personal information.</p>
+            </div>
+
+            <div class="card">
+                <img src="images/digital.png" alt="Digital Security">
+                <h3>🦠 Malware</h3>
+                <p>Malicious software that can damage your device or steal important data.</p>
+            </div>
+
+            <div class="card">
+                <img src="images/protection.png" alt="Protection">
+                <h3>🔑 Weak Passwords</h3>
+                <p>Simple passwords make it easy for hackers to access your online accounts.</p>
+            </div>
+
+            <div class="card">
+                <img src="images/wifi.png" alt="Public Wi-Fi Safety">
+                <h3>📶 Public Wi-Fi</h3>
+                <p>Using unsecured public Wi-Fi can expose your personal information to attackers.</p>
+            </div>
+
+        </div>
+
+    </section>
+    <!-- Safety Tips Section -->
+    <section class="tips" id="tips">
+
+    <h2>Cyber Safety Tips</h2>
+
+    <div class="tips-container">
+
+        <div class="tip">
+            <span>🔒</span>
+            <h3>Use Strong Passwords</h3>
+            <p>Create unique passwords with letters, numbers, and symbols.</p>
+        </div>
+
+        <div class="tip">
+            <span>📧</span>
+            <h3>Beware of Phishing</h3>
+            <p>Never click suspicious links or download unknown attachments.</p>
+        </div>
+
+        <div class="tip">
+            <span>🔄</span>
+            <h3>Keep Software Updated</h3>
+            <p>Install updates regularly to protect against security vulnerabilities.</p>
+        </div>
+
+        <div class="tip">
+            <span>🛡️</span>
+            <h3>Enable Two-Factor Authentication</h3>
+            <p>Add an extra layer of security to your online accounts.</p>
+        </div>
+
+    </div>
+
+    </section>
+    <!-- Password Strength Checker -->
+    <section class="password-section">
+
+    <h2>Password Strength Checker</h2>
+
+    <p>Enter a password to see how strong it is.</p>
+
+    <input type="password" id="passwordInput" placeholder="Enter your password">
+
+    <p id="strengthMessage">Strength: </p>
+
+    </section>
+    <!-- FAQ Section -->
+    <section class="faq" id="faq">
+
+    <h2>Frequently Asked Questions</h2>
+
+    <div class="faq-item">
+        <button class="faq-question">What is phishing?</button>
+        <div class="faq-answer">
+            <p>Phishing is a cyber attack where attackers trick users into revealing personal information through fake emails or websites.</p>
+        </div>
+    </div>
+
+    <div class="faq-item">
+        <button class="faq-question">Why are strong passwords important?</button>
+        <div class="faq-answer">
+            <p>Strong passwords make it much harder for hackers to gain unauthorized access to your accounts.</p>
+        </div>
+    </div>
+
+    <div class="faq-item">
+        <button class="faq-question">What is Two-Factor Authentication?</button>
+        <div class="faq-answer">
+            <p>Two-Factor Authentication (2FA) adds an extra security step by requiring another verification method besides your password.</p>
+        </div>
+    </div>
+
+    </section>
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+
+    <h2>Contact Us</h2>
+
+    <p>Have questions about cybersecurity? Send us a message!</p>
+
+    <form id="contactForm">
+
+        <input type="text" placeholder="Your Name" required>
+
+        <input type="email" placeholder="Your Email" required>
+
+        <textarea placeholder="Your Message" rows="5" required></textarea>
+
+        <button type="submit">Send Message</button>
+
+    </form>
+
+    <p id="successMessage"></p>
+
+    </section>
+    <!-- Footer -->
+    <footer class="footer">
+    <p>© 2026 CyberSafe. Stay Secure. Stay Aware.</p>
+    </footer>
+
+    
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
