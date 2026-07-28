@@ -421,3 +421,40 @@ body.light-mode .nav-links a{
     object-fit: cover;
     border-radius: 10px;
 }
+/* Detail Pages */
+
+.detail-page{
+    max-width:900px;
+    margin:120px auto 60px;
+    padding:40px;
+    background:#1c2541;
+    border-radius:15px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.3);
+}
+
+.detail-page h1{
+    text-align:center;
+    margin-bottom:20px;
+}
+
+.detail-page h2{
+    color:#3A86FF;
+    margin-top:30px;
+    margin-bottom:15px;
+}
+
+.detail-page p,
+.detail-page li{
+    line-height:1.8;
+    font-size:18px;
+}
+
+.detail-page ul{
+    margin-left:25px;
+}
+
+.detail-img{
+    width:220px;
+    display:block;
+    margin:30px auto;
+}
